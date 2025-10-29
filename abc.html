@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>welcome for voting</h1>
+
+    <label for="name">Name</label>
+    <input type="text" name="" id="name" placeholder="Enter your name"> <br><br>
+    <label for="age">Age</label>
+        <input type="text" name="" id="age" placeholder="Enter your age"><br><br>
+        <button onclick="vote()">sumbit</button>
+        <p id="result"></p>
+       <script>
+            function vote(){
+                var name=document.getElementById("name").value;
+                var age=document.getElementById("age").value;
+                var result=document.getElementById("result");
+                if(age>18){
+                    result.innerHTML="You are eligible";
+                }
+                else{
+                    result.innerHTML="You are still a child";
+                }
+            }
+        </script>
+        <style>
+            body{
+                
+                background-color:darkgray;
+                background-image:url('https://plus.unsplash.com/premium_photo-1708938893183-ef7b1362c33b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870')
+                background-size: auto;
+                background-repeat: no-repeat;
+            
+            }
+            h1{
+                color: brown;
+                text-align: center;
+            }
+            #form{
+                padding: auto;
+                background-origin: padding-box;
+            }
+         
+        </style>
+
+        
+    
+</body>
+</html>
